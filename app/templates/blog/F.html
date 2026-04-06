@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title> {{page_title }}</title>
+</head>
+<body>
+     <h1> Hello {{username }} from {{ city}}</h1>
+
+     <h2>Fruits I like:</h2>
+     <ul>
+      {% for fruit in fruits %}
+          <li> {{ fruit}}</li>
+      {% empty %}
+          <li> NO fruits today :(</li>
+      {% endfor %}
+     </ul>
+      <p>Uppercase city: {{ city|upper }}</p>
+</body>
+</html>
